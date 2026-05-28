@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1779925531417",
+    "title": "Configurar banco de dados",
+    "description": "Criar instância do Firestore na região southamerica-east1",
+    "owner": "Felipe",
+    "status": "EM_ANDAMENTO",
+    "createdAt": "2026-05-27T23:45:31.419Z"
+  },
+  {
+    "id": "1779925553075",
+    "title": "Deploy App Engine",
+    "description": "Publicar o front-end no Google Cloud App Engine",
+    "owner": "Felipe",
+    "status": "PENDENTE",
+    "createdAt": "2026-05-27T23:45:53.075Z"
+  }
+]
